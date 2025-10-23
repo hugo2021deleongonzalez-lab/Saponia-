@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saponia — Jabones Artesanales con Aroma a Coco y Lavanda</title>
+  <meta name="description" content="Saponia: jabones artesanales naturales con aroma a coco y lavanda. Suavidad, hidratación y frescura para todo tipo de piel." />
+  <style>
+    :root {
+      --verde: #2E8B57;
+      --fondo: linear-gradient(135deg,#e3ffe7,#d9e7ff);
+      --gris: #6b7280;
+      --rosa: #ffb6c1;
+      --amarillo: #fff3b0;
+      --azul: #c4e1ff;
+      font-family: 'Poppins', sans-serif;
+      --verde: #2E8B57;
+      --fondo: #f8fdf8;
+      --gris: #6b7280;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      margin: 0;
+      background: var(--fondo);
+      color: #1f2937;
+    }
+    header {
+      animation: fadeSlide 1s ease;
+      background: linear-gradient(45deg,#cbe5d3,#a8e6cf);
+      background: var(--verde);
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    header p {
+      margin: 0.3rem 0 0;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+    }
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      display: grid;
+      gap: 2rem;
+    }
+    .producto {
+      transition: transform .4s, box-shadow .4s;
+      animation: popIn .6s ease;
+      background: linear-gradient(180deg,#ffffff,#f7fff9);
+      background: white;
+      border-radius: 1rem;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      padding: 1.5rem;
+      text-align: center;
+    }
+    .producto img {
+      width: 100%;
+      max-width: 320px;
+      border-radius: 1rem;
+    }
+    .producto h2 {
+      color: var(--verde);
+      margin-top: 1rem;
+    }
+    .producto p {
+      color: var(--gris);
+    }
+    .precio {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: var(--verde);
+      margin-top: 0.5rem;
+    }
+    .boton {
+      background: var(--verde);
+      color: white;
+      border: none;
+      padding: 0.7rem 1.5rem;
+      border-radius: 0.5rem;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 0.8rem;
+    }
+    .producto:hover { transform: scale(1.03); transition: 0.3s; box-shadow: 0 8px 18px rgba(0,0,0,0.15);} header { background-image: url('sandbox:/mnt/data/WhatsApp Image 2025-10-22 at 10.31.42 PM.jpeg'); background-size: cover; background-position: center; color: white; }
+footer {
+      animation: fadeSlideUp 1.2s ease;
+      background: linear-gradient(90deg,#e6f4ea,#d6f7ff);
+      text-align: center;
+      padding: 1rem;
+      background: #e6f4ea;
+      color: #374151;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+  @keyframes fadeSlide {
+  0% { opacity:0; transform:translateY(-20px);} 100% {opacity:1; transform:translateY(0);} }
+@keyframes fadeSlideUp {
+  0% { opacity:0; transform:translateY(20px);} 100% {opacity:1; transform:translateY(0);} }
+@keyframes popIn {
+  0% {transform:scale(.8); opacity:.5;} 100% {transform:scale(1); opacity:1;} }
+@keyframes rainbowGlow {
+  0% {box-shadow:0 0 10px #ff8a80;} 25% {box-shadow:0 0 10px #ffd180;} 50% {box-shadow:0 0 10px #80d8ff;} 75% {box-shadow:0 0 10px #b388ff;} 100% {box-shadow:0 0 10px #ff8a80;} }
+.boton:hover {animation: rainbowGlow 1s infinite alternate;}
+.slider img:hover {transform:scale(1.08); transition:.3s;}
+</style>
+</head>
+<body>
+  <header style="background:#cbe5d3; color:#3d2d1c; text-align:center; padding:1.8rem; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+    <img src="sandbox:/mnt/data/WhatsApp Image 2025-10-22 at 10.31.42 PM.jpeg" alt="Logo Saponia" style="width:120px; border-radius:50%; margin-bottom:0.5rem;"/>
+    <h1>Saponia</h1>
+    <p>Jabones artesanales con aroma a coco y lavanda</p>
+  </header>
+  <main>
+    <section class="producto">
+      <img src="https://via.placeholder.com/320x200.png?text=Jabón+de+Coco" alt="Jabón artesanal de coco">
+      <h2>Jabón Artesanal de Coco</h2>
+      <p>Elaborado con aceite de coco natural, ideal para hidratar y nutrir la piel seca. Deja una sensación de suavidad y frescura tropical.</p>
+      <div class="precio">Q 13.00</div>
+      <button class="boton">Comprar ahora</button>
+    </section>
+
+    <section class="producto">
+      <img src="https://via.placeholder.com/320x200.png?text=Jabón+de+Lavanda" alt="Jabón artesanal de lavanda">
+      <h2>Jabón Artesanal de Lavanda</h2>
+      <p>Con aceite esencial de lavanda para relajar la piel y los sentidos. Ideal para usar antes de dormir o después de un largo día.</p>
+      <div class="precio">Q 13.00</div>
+      <button class="boton">Comprar ahora</button>
+    </section>
+    <section class="producto" style="background:#fff7ef;">
+      <h2>Beneficios de Nuestros Jabones</h2>
+      <ul style="text-align:left; color:#6b7280;">
+        <li>Hidratación profunda para todo tipo de piel</li>
+        <li>Aromaterapia natural que relaja y refresca</li>
+        <li>Elaborados sin químicos agresivos</li>
+        <li>Fórmula suave ideal para uso diario</li>
+        <li>Aroma duradero de coco o lavanda</li>
+      </ul>
+    </section>
+<section class="promo" style="background:#e6fff3; padding:1.5rem; border-radius:1rem; text-align:center; box-shadow:0 6px 16px rgba(0,0,0,0.1); animation: fadeIn 1.2s ease;">
+  <h2 style="color:#2E8B57;">¡Promoción Especial!</h2>
+  <p style="color:#555; max-width:700px; margin:0 auto;">Lleva 3 jabones artesanales y recibe un mini jabón GRATIS para viaje. Aromas relajantes y 100% naturales para consentir tu piel.</p>
+</section>
+<section class="info-extra" style="background:white; padding:2rem; border-radius:1rem; box-shadow:0 6px 16px rgba(0,0,0,0.1); animation: fadeIn 1.2s ease; margin-top:2rem;">
+  <h2 style="color:#2E8B57; text-align:center;">¿Por qué elegir Saponia?</h2>
+  <p style="color:#555; max-width:900px; margin:0 auto; text-align:center; line-height:1.6;">Nuestros jabones artesanales están elaborados con ingredientes 100% naturales, pensados para cuidar y nutrir tu piel. Cada barra es creada a mano con aceites esenciales que brindan beneficios terapéuticos y aromas relajantes. ¡Perfectos para uso diario!</p>
+
+  <h3 style="margin-top:1.5rem; color:#2E8B57;">Ingredientes Naturales</h3>
+  <ul style="color:#6b7280;">
+    <li>Aceite de coco para humectación profunda</li>
+    <li>Esencia natural de lavanda para relajación</li>
+    <li>Aceite de oliva para suavizar la piel</li>
+    <li>Extracto de hierbas naturales</li>
+  </ul>
+
+  <h3 style="margin-top:1.5rem; color:#2E8B57;">Beneficios Principales</h3>
+  <ul style="color:#6b7280;">
+    <li>Elimina impurezas sin resecar</li>
+    <li>Promueve la relajación mental</li>
+    <li>Ideal para piel sensible</li>
+    <li>Aroma duradero y refrescante</li>
+  </ul>
+
+  <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-top:1.5rem;">
+    <img src="https://cdn.pixabay.com/photo/2016/08/11/10/37/soap-1582978_1280.jpg" style="width:250px; border-radius:1rem;" />
+    <img src="https://cdn.pixabay.com/photo/2016/03/27/19/57/lavender-1287875_1280.jpg" style="width:250px; border-radius:1rem;" />
+    <img src="https://cdn.pixabay.com/photo/2018/01/18/21/24/soap-3097117_1280.jpg" style="width:250px; border-radius:1rem;" />
+  </div>
+
+  <h3 style="margin-top:2rem; color:#2E8B57; text-align:center;">Testimonios de Clientes</h3>
+  <p style="color:#6b7280; max-width:800px; margin:0 auto; text-align:center; font-style:italic;">"Desde que uso Saponia mi piel está más suave y fresca. ¡El de lavanda me ayuda a dormir mejor!" — Cliente satisfecho.</p>
+
+</section>
+<section class="sellos" style="display:flex; justify-content:center; gap:1rem; margin-top:2rem; flex-wrap:wrap;">
+  <div style="background:#eaffea; padding:1rem 1.5rem; border-radius:1rem; font-weight:bold;">✅ 100% Natural</div>
+  <div style="background:#fff3e6; padding:1rem 1.5rem; border-radius:1rem; font-weight:bold;">👐 Hecho a Mano</div>
+  <div style="background:#eaf4ff; padding:1rem 1.5rem; border-radius:1rem; font-weight:bold;">🌱 Eco-Friendly</div>
+</section>
+
+<section class="slider" style="margin-top:2rem; text-align:center;">
+  <h2 style="color:#2E8B57;">Galería de Productos</h2>
+  <div style="display:flex; overflow-x:auto; gap:1rem; padding:1rem;">
+    <img src="https://cdn.pixabay.com/photo/2018/01/18/21/24/soap-3097117_1280.jpg" style="width:250px; border-radius:1rem;" />
+    <img src="https://cdn.pixabay.com/photo/2017/03/02/05/24/spa-2110333_1280.jpg" style="width:250px; border-radius:1rem;" />
+    <img src="https://cdn.pixabay.com/photo/2018/04/05/11/35/soap-3293298_1280.jpg" style="width:250px; border-radius:1rem;" />
+  </div>
+</section>
+
+<section class="calificacion" style="margin-top:2rem; text-align:center;">
+  <h2 style="color:#2E8B57;">Valoración</h2>
+  <p style="font-size:1.5rem;">⭐⭐⭐⭐⭐ (5/5)</p>
+  <p style="color:#6b7280;">Más de 300 clientes satisfechos</p>
+</section>
+
+<section class="contador" style="margin-top:2rem; text-align:center; background:#f5fff5; padding:1.5rem; border-radius:1rem;">
+  <h2 style="color:#2E8B57;">Nuestro Impacto</h2>
+  <p style="font-size:1.2rem;">🧼 <strong>1500+</strong> jabones vendidos</p>
+  <p style="font-size:1.2rem;">😊 <strong>700+</strong> clientes felices</p>
+  <p style="font-size:1.2rem;">🕒 <strong>2</strong> años de experiencia</p>
+</section>
+
+<section class="elaboracion" style="margin-top:2rem; background:white; padding:1.5rem; border-radius:1rem; box-shadow:0 6px 12px rgba(0,0,0,0.1);">
+  <h2 style="color:#2E8B57; text-align:center;">¿Cómo Elaboramos Nuestros Jabones?</h2>
+  <ol style="color:#6b7280; line-height:1.6; max-width:800px; margin:0 auto;">
+    <li>Seleccionamos aceites esenciales naturales</li>
+    <li>Mezclamos ingredientes cuidadosamente</li>
+    <li>Vertemos en moldes artesanales</li>
+    <li>Dejamos reposar para curado natural</li>
+    <li>Empaquetamos ecológicamente</li>
+  </ol>
+</section>
+</main>
+<style>
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+.producto img { animation: pop 0.8s ease; }
+@keyframes pop { 0% {transform:scale(0.8);} 100% {transform:scale(1);} }
+</style>
+
+  <footer>
+    © 2025 Saponia Jabones Artesanales · Naturaleza y cuidado en cada barra
+  </footer>
+<a href="https://wa.me/50239532236" style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:15px 20px; border-radius:50px; font-weight:bold; box-shadow:0 0 10px rgba(0,0,0,0.3); text-decoration:none;">WhatsApp Pedido</a>
+</body>
+</html>
+
+
